@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ============================================================
+    PAGE TITLE — Edit your name here
+  ============================================================ -->
+  <title>Muhammad Fauzan Ahsani · Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet" />
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cormorant Garamond', 'serif'],
+            body:    ['DM Sans', 'sans-serif'],
+            mono:    ['IBM Plex Mono', 'monospace'],
+          },
+          colors: {
+            bg:      '#0c0c10',
+            surface: '#13131a',
+            border:  '#1e1e2a',
+            gold:    '#c9a84c',
+            'gold-light': '#e2c97e',
+            muted:   '#5c5c7a',
+            text:    '#e8e8f0',
+          },
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="bg-bg text-text font-body antialiased">
+
+  <!-- ─── NOISE OVERLAY ─────────────────────────────────────── -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ─── NAV ──────────────────────────────────────────────── -->
+  <nav class="fixed top-0 left-0 right-0 z-50 nav-blur">
+    <div class="max-w-5xl mx-auto px-6 h-14 flex items-center justify-between">
+      <!-- ============================================================
+        NAV LOGO — Edit your initials
+      ============================================================ -->
+      <span class="font-display text-xl text-gold tracking-widest">YF</span>
+      <div class="flex gap-6 text-xs font-mono text-muted tracking-widest uppercase">
+        <a href="#about"      class="nav-link">About</a>
+        <a href="#skills"     class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects"   class="nav-link">Projects</a>
+        <a href="#contact"    class="nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────────── -->
+  <header class="min-h-screen flex items-center px-6 pt-20" id="hero">
+    <div class="max-w-5xl mx-auto w-full">
+      <div class="hero-grid">
+        <!-- Left: Name block -->
+        <div class="reveal">
+          <!-- ============================================================
+            HERO — Edit your name, title, and tagline
+          ============================================================ -->
+          <p class="font-mono text-xs text-gold tracking-[0.3em] mb-6 uppercase">Available for opportunities</p>
+          <h1 class="font-display font-light leading-[0.95] text-text">
+            <span class="block text-[clamp(4rem,10vw,8rem)]">Muhammad</span>
+            <span class="block text-[clamp(4rem,10vw,8rem)] text-gold italic">Fauzan Ahsani</span>
+          </h1>
+          <div class="mt-8 flex items-center gap-4">
+            <div class="w-12 h-[1px] bg-gold"></div>
+            <p class="font-body font-light text-muted text-sm tracking-wider">
+              Software Engineer · Competitive Programmer · Robotics
+            </p>
+          </div>
+          <p class="mt-6 text-text/70 font-light text-base leading-relaxed max-w-md">
+            Student at Universitas Lambung Mangkurat. Passionate about algorithms, physics, and building things that work elegantly.
+          </p>
+          <div class="mt-10 flex gap-4">
+            <a href="#contact" class="btn-primary">Get in touch</a>
+            <a href="#projects" class="btn-ghost">View work</a>
+          </div>
+        </div>
+
+        <!-- Right: Status card -->
+        <div class="reveal reveal-delay-2 self-center">
+          <div class="status-card">
+            <div class="flex items-center gap-3 mb-6">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span class="font-mono text-xs text-muted tracking-widest uppercase">Current status</span>
+            </div>
+            <!-- ============================================================
+              STATUS CARD — Edit your current focus / location / availability
+            ============================================================ -->
+            <div class="space-y-4">
+              <div class="status-row">
+                <span class="status-label">Location</span>
+                <span class="status-value">Banjarmasin, Indonesia</span>
+              </div>
+              <div class="status-row">
+                <span class="status-label">Study</span>
+                <span class="status-value">Information Technology · ULM</span>
+              </div>
+              <div class="status-row">
+                <span class="status-label">Focus</span>
+                <span class="status-value">ML · Robotics · CP</span>
+              </div>
+              <div class="status-row">
+                <span class="status-label">Codeforces</span>
+                <span class="status-value font-mono text-gold">minamotoyuki</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 pb-32 space-y-36">
+
+    <!-- ─── ABOUT ─────────────────────────────────────────── -->
+    <section id="about" class="reveal">
+      <div class="section-header">
+        <span class="section-index font-mono">01</span>
+        <h2 class="section-title">About</h2>
+      </div>
+      <!-- ============================================================
+        ABOUT — Edit your bio paragraphs
+      ============================================================ -->
+      <div class="grid md:grid-cols-2 gap-12 mt-12">
+        <div class="space-y-5 text-text/70 font-light leading-relaxed">
+          <p>
+            I'm an Informatics student with a background in physics olympiad, which
+            shaped my love for rigorous problem-solving. I compete on Codeforces and
+            apply that algorithmic thinking to real engineering challenges.
+          </p>
+          <p>
+            My work spans machine learning pipelines, humanoid robot kinematics,
+            and redesigning curriculum for the DSA practicum I assist with —
+            always pushing for cleaner abstractions and better tooling.
+          </p>
+        </div>
+        <div class="space-y-5 text-text/70 font-light leading-relaxed">
+          <p>
+            When I'm not grinding contests or debugging IK solvers, I'm usually
+            writing technical notes in my own style, exploring Physics-Informed
+            Neural Networks for my thesis, or helping a government archive
+            digitization project with on-device OCR.
+          </p>
+          <p>
+            I believe good software should be provably correct, fast enough to matter,
+            and written as if the next person who reads it is a hostile examiner.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SKILLS ────────────────────────────────────────── -->
+    <section id="skills" class="reveal">
+      <div class="section-header">
+        <span class="section-index font-mono">02</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+
+      <!-- ============================================================
+        SKILLS — Add, edit, or remove skill groups and items freely.
+        Structure:
+          <div class="skill-group"> ... </div>
+        Each group has a .skill-group-title and a list of .skill-tag chips.
+      ============================================================ -->
+      <div class="mt-12 space-y-10">
+
+        <!-- Languages -->
+        <div class="skill-group">
+          <h3 class="skill-group-title">Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">C++23</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Typst</span>
+          </div>
+        </div>
+
+        <!-- Frameworks & Libraries -->
+        <div class="skill-group">
+          <h3 class="skill-group-title">Frameworks &amp; Libraries</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">PyTorch</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">OpenCV</span>
+            <span class="skill-tag">Flask</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">ROS 2</span>
+          </div>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="skill-group">
+          <h3 class="skill-group-title">Tools &amp; Platforms</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git · GitHub</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">GitHub Actions</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Conda</span>
+          </div>
+        </div>
+
+        <!-- Domains -->
+        <div class="skill-group">
+          <h3 class="skill-group-title">Domains</h3>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--gold">Competitive Programming</span>
+            <span class="skill-tag skill-tag--gold">Machine Learning</span>
+            <span class="skill-tag skill-tag--gold">Robotics</span>
+            <span class="skill-tag skill-tag--gold">Software Testing</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── EXPERIENCE ────────────────────────────────────── -->
+    <section id="experience" class="reveal">
+      <div class="section-header">
+        <span class="section-index font-mono">03</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <!-- ============================================================
+        EXPERIENCE — Add, edit, or remove .exp-item blocks.
+        Fields: role, org, period, location, description list items.
+      ============================================================ -->
+      <div class="mt-12 space-y-0">
+
+        <div class="exp-item">
+          <div class="exp-dot"></div>
+          <div class="exp-content">
+            <div class="exp-header">
+              <div>
+                <h3 class="exp-role">Practicum Assistant — Data Structures &amp; Algorithms</h3>
+                <p class="exp-org">Universitas Lambung Mangkurat</p>
+              </div>
+              <div class="text-right">
+                <span class="exp-period">2024 — Present</span>
+                <p class="exp-location">Banjarmasin, ID</p>
+              </div>
+            </div>
+            <ul class="exp-list">
+              <li>Proposed and leading a curriculum redesign toward ITB-style ADT modules with C++23 and GitHub Classroom auto-grading.</li>
+              <li>Built a Stack template with a 19-test automated grading suite using GitHub Actions and AddressSanitizer.</li>
+              <li>Designed CP-style problem sets (point-line/circle classification) replacing passive CRUD-style labs.</li>
+            </ul>
+          </div>
+        </div>
+
+
+        <!-- ADD MORE exp-item blocks here -->
+
+      </div>
+    </section>
+
+
+
+    <!-- ─── CONTACT ───────────────────────────────────────── -->
+    <section id="contact" class="reveal">
+      <div class="section-header">
+        <span class="section-index font-mono">04</span>
+        <h2 class="section-title">Contact</h2>
+      </div>
+      <!-- ============================================================
+        CONTACT — Edit your email, GitHub, LinkedIn, etc.
+      ============================================================ -->
+      <div class="mt-12 flex flex-col md:flex-row gap-10 items-start">
+        <div class="max-w-sm">
+          <p class="font-display text-3xl font-light italic text-text/80 leading-snug">
+            Let's build something worth proving correct.
+          </p>
+          <p class="mt-4 text-text/50 font-light text-sm leading-relaxed">
+            Open to internships, research collaborations, and interesting engineering problems.
+          </p>
+        </div>
+        <div class="flex-1 space-y-4">
+          <a href="mailto:you@email.com" class="contact-link">
+            <span class="contact-link-label font-mono text-xs">Email</span>
+            <span class="contact-link-value">mhdfauzanahsani@gmail.com</span>
+            <span class="contact-link-arrow">↗</span>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" class="contact-link">
+            <span class="contact-link-label font-mono text-xs">GitHub</span>
+            <span class="contact-link-value">github.com/MinamotoYuki46</span>
+            <span class="contact-link-arrow">↗</span>
+          </a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" class="contact-link">
+            <span class="contact-link-label font-mono text-xs">LinkedIn</span>
+            <span class="contact-link-value"></span>linkedin.com/in/muhammad-fauzan-ahsani-0457b9246</span>
+            <span class="contact-link-arrow">↗</span>
+          </a>
+          <a href="https://codeforces.com/profile/yourusername" target="_blank" class="contact-link">
+            <span class="contact-link-label font-mono text-xs">Codeforces</span>
+            <span class="contact-link-value">codeforces.com/profile/minamotoyuki</span>
+            <span class="contact-link-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── FOOTER ───────────────────────────────────────────── -->
+  <footer class="border-t border-border py-8 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-3">
+      <span class="font-display text-lg text-gold">YF</span>
+      <p class="font-mono text-xs text-muted tracking-widest">
+        <!-- Edit year / name -->
+        © 2025 Yuki Fauzan · Built with HTML · Deployed on Vercel
+      </p>
+    </div>
+  </footer>
+
+  <!-- ─── SCROLL REVEAL SCRIPT ──────────────────────────────── -->
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add('revealed');
+            observer.unobserve(e.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+
+</body>
+</html>
